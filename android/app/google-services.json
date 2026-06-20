@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "274831968073",
+    "firebase_url": "https://expenses-1293b-default-rtdb.firebaseio.com",
+    "project_id": "expenses-1293b",
+    "storage_bucket": "expenses-1293b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274831968073:android:b06d7a587e3fc492b1bc98",
+        "android_client_info": {
+          "package_name": "com.example.appexp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "274831968073-kv3kjrn8ch45l3a6qiq6go71k2bjh0th.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvf7f5UD3bXaD4Uwdk22CLBr9ryl7kMbY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "274831968073-kv3kjrn8ch45l3a6qiq6go71k2bjh0th.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274831968073:android:a6d799bd7c646351b1bc98",
+        "android_client_info": {
+          "package_name": "com.example.projectexpenses"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "274831968073-kv3kjrn8ch45l3a6qiq6go71k2bjh0th.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvf7f5UD3bXaD4Uwdk22CLBr9ryl7kMbY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "274831968073-kv3kjrn8ch45l3a6qiq6go71k2bjh0th.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
