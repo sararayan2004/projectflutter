@@ -4,7 +4,7 @@ import 'transaction.dart';
 class FirestoreService {
   final FirebaseFirestore db = FirebaseFirestore.instance;
 
-  // ➕ ADD
+
   Future<String> addExpense(String uid, TransactionModel transaction) async {
     final doc = await db
         .collection('users')
@@ -21,7 +21,7 @@ class FirestoreService {
     return doc.id;
   }
 
-  // 📥 GET ALL
+
   Future<List<TransactionModel>> getExpenses(String uid) async {
     final snap = await db
         .collection('users')
@@ -42,7 +42,7 @@ class FirestoreService {
     }).toList();
   }
 
-  // ✏️ UPDATE
+
   Future<void> updateExpense(String uid, TransactionModel transaction) async {
     if (transaction.firebaseId == null) return;
 
@@ -60,7 +60,7 @@ class FirestoreService {
         });
   }
 
-  // 🗑 DELETE
+
   Future<void> deleteExpense(String uid, String firebaseId) async {
     await db
         .collection('users')
@@ -70,7 +70,7 @@ class FirestoreService {
         .delete();
   }
 
-  // 🔍 CHECK DOCUMENT
+
   Future<bool> exists(String uid, String firebaseId) async {
     final doc = await db
         .collection('users')

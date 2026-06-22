@@ -33,7 +33,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
     Future.delayed(Duration.zero, () async {
       await syncService.sync();
-      load(); // 🔥 مهم لتحديث الحالة بعد Sync
+      load();
     });
   }
 
@@ -58,7 +58,7 @@ class _HomeScreenState extends State<HomeScreen> {
             icon: const Icon(Icons.sync),
             onPressed: () async {
               await syncService.sync();
-              load(); // 🔥 تحديث البيانات بعد Sync
+              load();
 
               if (mounted) {
                 ScaffoldMessenger.of(context).showSnackBar(
@@ -114,7 +114,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     vertical: 5,
                   ),
 
-// 🔥 لون الكارد حسب sync
+
                   color: t.synced == 1
                       ? Colors.green.shade50
                       : Colors.red.shade50,

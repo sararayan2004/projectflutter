@@ -28,7 +28,7 @@ class SQLiteService {
     );
   }
 
-  // ➕ INSERT
+
   static Future<int> insert(TransactionModel t) async {
     return await _db!.insert(
       'transactions',
@@ -36,7 +36,6 @@ class SQLiteService {
     );
   }
 
-  // 📥 GET ALL
   static Future<List<TransactionModel>> getAll() async {
     final data = await _db!.query(
       'transactions',
@@ -46,7 +45,7 @@ class SQLiteService {
     return data.map((e) => TransactionModel.fromMap(e)).toList();
   }
 
-  // 📤 GET UNSYNCED
+
   static Future<List<TransactionModel>> getUnsyncedTransactions() async {
     final data = await _db!.query(
       'transactions',
@@ -57,7 +56,7 @@ class SQLiteService {
     return data.map((e) => TransactionModel.fromMap(e)).toList();
   }
 
-  // ✅ MARK AS SYNCED
+
   static Future<void> markAsSynced(
       int localId,
       String firebaseId,
@@ -73,9 +72,9 @@ class SQLiteService {
     );
   }
 
-  // ✏️ UPDATE
+
   static Future<int> update(TransactionModel t) async {
-    t.synced = 0; // يحتاج إعادة مزامنة
+    t.synced = 0;
 
     return await _db!.update(
       'transactions',
@@ -85,7 +84,6 @@ class SQLiteService {
     );
   }
 
-  // 🗑 DELETE
   static Future<int> delete(int id) async {
     return await _db!.delete(
       'transactions',
@@ -94,7 +92,7 @@ class SQLiteService {
     );
   }
 
-  // 🔍 GET BY ID
+
   static Future<TransactionModel?> getById(int id) async {
     final data = await _db!.query(
       'transactions',
